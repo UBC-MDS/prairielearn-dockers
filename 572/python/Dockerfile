@@ -1,5 +1,5 @@
 # Use the base image provided by MDS
-FROM ubcmds/base-python:150754e
+FROM ubcmds/otter-python:db4a1a6
 
 # Define additional packages that are specific to this course
 ENV PYTHON_PACKAGES="scipy torch torchvision torchaudio torch-summary"
